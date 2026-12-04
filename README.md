@@ -86,6 +86,8 @@ ai-data-analyzer/
 
 The objective of this project is to make essential data analysis and data cleaning operations accessible through a simple, interactive web application.
 
-## 👨‍💻 Author
+## 👨‍💻 Development
 
-Developed as a hands-on Python and Data Analytics project.
+Built through AI-assisted development (vibe coding), with hands-on experimentation, testing, debugging, and feature development.
+
+This project is part of my learning journey in Python, Data Analytics, and application development.
